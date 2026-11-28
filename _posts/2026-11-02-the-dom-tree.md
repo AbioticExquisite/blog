@@ -13,29 +13,29 @@ Here's an image for visuals:
 
 (image here)
 
-<html> - holds every single element
-<head>
-  <title>DOM Tree</title> - child of <head>
-</head> \
-          - children of <html>, siblings of each other
-<body>  /
-  <p>I love DOM trees!</p> - child of body, sibling of ul
-  <ul> - child of body, parent of li
-    <li>Uno</li>  \
-                    - children of <ul>, siblings of each other
-    <li>Deux</li> /
-  </ul>
-</body>
-</html>
+// <html> - holds every single element
+// <head>
+//  <title>DOM Tree</title> - child of <head>
+// </head> \
+//          - children of <html>, siblings of each other
+// <body>  /
+//  <p>I love DOM trees!</p> - child of body, sibling of ul
+//   <ul> - child of body, parent of li
+//    <li>Uno</li>  \
+//                    - children of <ul>, siblings of each other
+//    <li>Deux</li> /
+//  </ul>
+// </body>
+// </html>
 
 
 With that being said, here are a few examples.
 
 ## Example 1 - Accessing an Element
 Beneath is a piece of code.
-**HTML:** <p id="fact">Welcome</p>
+// **HTML:** <p id="fact">Welcome</p>
 **JavaScript:**
-let para = document.getElementById("fact");
-console.log(para);
-console.log(para.textContent);
+// let para = document.getElementById("fact");
+// console.log(para);
+// console.log(para.textContent);
 What each part does is that the document is referring to the webpage.
