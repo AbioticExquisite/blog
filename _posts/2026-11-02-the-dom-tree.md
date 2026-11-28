@@ -13,29 +13,32 @@ Here's an image for visuals:
 
 (image here)
 
-// <html> - holds every single element
-// <head>
-//  <title>DOM Tree</title> - child of <head>
-// </head> \
-//          - children of <html>, siblings of each other
-// <body>  /
-//  <p>I love DOM trees!</p> - child of body, sibling of ul
-//   <ul> - child of body, parent of li
-//    <li>Uno</li>  \
-//                    - children of <ul>, siblings of each other
-//    <li>Deux</li> /
-//  </ul>
-// </body>
-// </html>
+<html> - holds every single element <br>
+<head> <br>
+   <title>DOM Tree</title>- child of <head> <br>
+ </head>   -v <br>
+             - children of <html>, siblings of each other <br>
+ <body>    -^ <br>
+ <p>I love DOM trees!</p> - child of body, sibling of ul <br>
+   <ul> - child of body, parent of li <br>
+     <li>Uno</li>  -v <br>
+                     - children of <ul>, siblings of each other <br>
+     <li>Deux</li> -^ <br>
+   </ul> <br>
+ </body> <br>
+ </html> <br>
 
-
-With that being said, here are a few examples.
-
+With that being said, here are a few examples. <br>
+(fix this during school)
 ## Example 1 - Accessing an Element
-Beneath is a piece of code.
-// **HTML:** <p id="fact">Welcome</p>
-**JavaScript:**
-// let para = document.getElementById("fact");
-// console.log(para);
-// console.log(para.textContent);
-What each part does is that the document is referring to the webpage.
+Beneath is a piece of code. <br>
+**HTML:** <p id="fact">Welcome</p> <br>
+**JavaScript:** <br>
+let para = document.getElementById("fact"); <br>
+console.log(para); <br>
+console.log(para.textContent); <br>
+The document is referring to the webpage while getElementById() searches the DOM tree for the element with what's in the parentheses (id="fact"). <br>
+Console.log(para) prints the whole HTML element whereas the para.textContent prints only the text inside the element on the page and console.
+
+## Example 2 - Creating a New Element
+
