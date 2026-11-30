@@ -25,7 +25,7 @@ With that being said, below are a few examples. <br>
 </div\>
 
 **JavaScript:** <br>
-let box = document.getElementById("box");
+let box = document.getElementById("box"); <br>
 console.log(box.firstElementChild.textContent);
 
 **Explanation:**
@@ -51,3 +51,10 @@ The final output has <li\>Pizza</li\> between the <ul\> because list.appendChild
 A common mistake would be writing food.appendChild(list) and not the other way around. To fix this, keep in mind that in this case, since <ul\> is the one with the id="list," it should be written as list first and not food.
 
 ## Example 3 - 
+**HTML:** <br>
+
+
+**JavaScript:** <br>
+
+
+©2026 AbioticExquisite. All rights reserved.
