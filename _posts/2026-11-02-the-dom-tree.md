@@ -64,11 +64,12 @@ A common mistake would be writing food.appendChild(list) and not the other way a
 let list = document.getElementById("list"); <br>
 console.log(list.nextElementSibling.textContent);
 
-**Explanation:** Inside the HTML there's a bullet-point list. The first li has an id of "list." In JavaScript, we get the element by the id, then log list.nextElementSibling.textContent. This will show the output as "Banana" shown in the console. This is because all the li are in the ul, making them siblings with ul as their direct parent. The nextElementSibling goes from "Apple" to "Banana," since "Apple" is the one with the id.
+**Explanation:** Inside the HTML there's a bullet-point list. The first li has an id of "list." In JavaScript, we get the element by the id, then log list.nextElementSibling.textContent. This will show the output as "Banana" shown in the console. This is because all the li are in the ul, making them siblings with ul as their direct parent. The nextElementSibling goes from "Apple" to "Banana," since "Apple" is the one with the id followed by "Banana" (the next element sibling).
 
 **Common Mistake:** A common mistake might be to type out console.log(list[1]). The output of this would be undefined. However, to fix this and still use square brackets, it has to be written like this: <br>
 HTML: <br>
-<ul\ id="list"> (move id="list" from the first li inside ul)<br>
+// (move id="list" from the first li inside ul)
+<ul\ id="list"><br>
   <li\>Apple</li\> <br>
   <li\>Banana</li\> <br>
   <li\>Smoothie</li\> <br>
